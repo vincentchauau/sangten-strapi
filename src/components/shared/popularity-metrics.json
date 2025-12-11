@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_shared_popularity_metrics",
+  "info": {
+    "displayName": "Popularity Metrics"
+  },
+  "options": {},
+  "attributes": {
+    "followerCount": {
+      "type": "biginteger"
+    },
+    "monthlyTraffic": {
+      "type": "biginteger"
+    },
+    "proofOfTraffic": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

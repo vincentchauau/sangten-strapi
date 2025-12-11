@@ -1,0 +1,48 @@
+{
+  "collectionName": "components_shared_business_metrics",
+  "info": {
+    "displayName": "Business Metrics"
+  },
+  "options": {},
+  "attributes": {
+    "annualRevenue": {
+      "type": "biginteger"
+    },
+    "annualProfit": {
+      "type": "biginteger"
+    },
+    "financialStatements": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "employeeCount": {
+      "type": "integer"
+    },
+    "taxNumber": {
+      "type": "string"
+    },
+    "businessLicense": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "province": {
+      "type": "string"
+    },
+    "suburb": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

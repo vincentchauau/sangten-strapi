@@ -1,0 +1,26 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "sangten-db.c96gosku2wzg.ap-southeast-1.rds.amazonaws.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "PROD",
+            "database": "postgres",
+            "username": "postgres",
+            "password": "ciR8uz93uLI4w9EVQbPH"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "sangten-db-pit.c96gosku2wzg.ap-southeast-1.rds.amazonaws.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "PROD_backup",
+            "database": "postgres",
+            "username": "postgres",
+            "password": "ciR8uz93uLI4w9EVQbPH"
+        }
+    ]
+}

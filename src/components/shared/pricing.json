@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_pricings",
+  "info": {
+    "displayName": "Price"
+  },
+  "options": {},
+  "attributes": {
+    "price": {
+      "type": "biginteger"
+    },
+    "currency": {
+      "type": "enumeration",
+      "enum": [
+        "VND",
+        "USD"
+      ]
+    }
+  },
+  "config": {}
+}
